@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mystic Mart — Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <div class="sigil">🪄</div>
+      <div>
+        <h1>Mystic Mart</h1>
+        <p class="lead">Find potions, scrolls & curious curiosities. Feel the magic in every interaction.</p>
+      </div>
+    </div>
+    <div class="lead">✨ Free transfiguration on orders over 50 ✨</div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div class="product-grid" id="productGrid"></div>
+
+      
+    </section>
+
+    <aside class="cart" aria-live="polite">
+      <h2>Cart</h2>
+
+      <div class="meta"><div>Items:</div><div id="itemCount">0</div></div>
+      <div class="meta"><div>Subtotal:</div><div id="subtotal">0 ✦</div></div>
+      <div class="meta"><div>Discount:</div><div id="discount">0 ✦</div></div>
+      <div class="meta"><div class="totals">Total:</div><div class="totals" id="total">0 ✦</div></div>
+
+      <div class="coupon">
+        <input id="couponInput" placeholder="Enter magic code (e.g. FIRE10)" />
+      </div>
+
+      <div class="hint small-msg" id="couponHint">No coupon applied</div>
+      <div class="small-msg">Mystic Mart messages:</div>
+      <div class="small-msg" id="cartMessage">Welcome, brave shopper. The shelves hum softly.</div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
